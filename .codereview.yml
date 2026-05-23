@@ -1,0 +1,39 @@
+# .codereview.yml
+# Place this file in the root of any repo you want the bot to review.
+# All fields are optional — defaults are used if not specified.
+
+# Strictness level: low | medium | high
+# low    → only critical issues
+# medium → critical + warnings (default)
+# high   → all issues including info
+strictness: medium
+
+# LLM provider override: claude | openai | both
+# Overrides the server's LLM_PROVIDER env var for this specific repo
+# llm_provider: claude
+
+# Paths to skip (prefix match)
+ignore_paths:
+  - tests/
+  - migrations/
+  - docs/
+  - scripts/
+
+# File extensions to skip
+ignore_extensions:
+  - .md
+  - .txt
+  - .csv
+
+# Max number of files reviewed per PR (default: 20)
+max_files_per_review: 20
+
+# Issue categories to include: bug | security | performance | style
+categories:
+  - bug
+  - security
+  - performance
+  - style
+
+# Minimum severity to report: info | warning | critical
+min_severity: info
